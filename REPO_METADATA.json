@@ -1,0 +1,12 @@
+{
+  "name": "trajscope-ai",
+  "description": "Counterfactual-style root-cause attribution for AI-agent execution traces.",
+  "topics": [
+    "ai-agents",
+    "observability",
+    "debugging",
+    "causal-inference",
+    "llm-agents"
+  ],
+  "visibility": "public"
+}

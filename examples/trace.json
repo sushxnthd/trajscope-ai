@@ -1,0 +1,26 @@
+[
+  {
+    "id": "plan",
+    "kind": "reasoning",
+    "success": true,
+    "latency_ms": 40,
+    "confidence": 0.9,
+    "parent": null
+  },
+  {
+    "id": "search",
+    "kind": "tool",
+    "success": false,
+    "latency_ms": 2100,
+    "confidence": 0.25,
+    "parent": "plan"
+  },
+  {
+    "id": "answer",
+    "kind": "action",
+    "success": true,
+    "latency_ms": 110,
+    "confidence": 0.65,
+    "parent": "search"
+  }
+]
