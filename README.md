@@ -1,6 +1,7 @@
 # trajscope-ai
 
 [![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF)](.github/workflows/ci.yml) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[**Live demo →**](https://sushxnthd.github.io/trajscope-ai/) · [Architecture](docs/architecture.md) · [Benchmarks](benchmarks/results.json)
 
 
 Counterfactual-style attribution for agent traces. `trajscope` ranks the events most likely to explain a failed run and extracts the suspect path through the execution graph.
